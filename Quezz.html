@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Premium IT & Software Quiz</title>
+<link rel="stylesheet" href="styl.css">
+</head>
+
+<body>
+
+<div class="quiz">
+  <h2 id="title">Choose Your Field</h2>
+
+  <div id="options">
+    <button onclick="selectField('IT')">IT</button>
+    <button onclick="selectField('Software')">Software</button>
+  </div>
+
+  <p id="level">Level: -</p>
+  <p id="score">Score: 0</p>
+  <p id="timer">⏱️ 10s</p>
+
+  <div class="progress-wrapper">
+    <div id="progress-bar"></div>
+  </div>
+  <p id="progress-text">Progress: 0%</p>
+
+  <div class="message" id="message"></div>
+</div>
+
+<canvas id="confetti"></canvas>
+
+<script src="script.js"></script>
+
+</body>
+</html>
